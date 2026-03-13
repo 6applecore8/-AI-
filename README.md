@@ -1,5 +1,5 @@
 ## 项目简介
-
+感谢鱼皮提供的学习教程以及源码
 `yu-ai-agent` 是一个基于 **Spring Boot 3** 和 **Spring AI / LangChain4j** 的 AI 智能体应用平台，配合前端 `yu-ai-agent-frontend`（Vue3）实现完整的 Web 交互。
 
 项目内置多个示例智能体及工具，包括：
